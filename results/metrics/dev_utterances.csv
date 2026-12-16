@@ -1,0 +1,5 @@
+utt_id,speaker,gender,duration_s,source
+6829-68771-0033,6829,F,5.95,LibriSpeech/test-clean/6829/68771/6829-68771-0033.flac
+4446-2275-0040,4446,F,7.46,LibriSpeech/test-clean/4446/2275/4446-2275-0040.flac
+7176-88083-0003,7176,M,8.1,LibriSpeech/test-clean/7176/88083/7176-88083-0003.flac
+7729-102255-0035,7729,M,6.12,LibriSpeech/test-clean/7729/102255/7729-102255-0035.flac

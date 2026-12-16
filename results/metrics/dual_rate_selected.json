@@ -1,0 +1,6 @@
+{
+  "variant": "D_switch_4.5dB",
+  "track_alpha": 0.95,
+  "switch_alpha": 0.8,
+  "switch_db": 4.5
+}
